@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Login</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="login-body">
+
+    <div class="login-card">
+        <div class="login-logo">
+            <div class="logo-icon">⚡</div>
+            <h1>IntelliWatt</h1>
+        </div>
+
+        <p class="login-subtitle">
+            Login to access smart campus energy monitoring, ESG reports, ML prediction, campus map, and Wattson AI insights.
+        </p>
+
+        {% if error %}
+        <div class="login-error">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        {% if registered %}
+<div class="login-success">
+    Account created successfully. Please login to continue.
+</div>
+{% endif %}
+
+        <form method="POST" class="login-form">
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required />
+            </div>
+
+            <button type="submit" class="predict-btn">
+                <i data-lucide="log-in"></i>
+                Login
+            </button>
+        </form>
+
+        <p class="auth-switch">
+            New to IntelliWatt?
+            <a href="/register">Create an account</a>
+        </p>
+
+        <a href="/" class="back-home-link">← Back to Home</a>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

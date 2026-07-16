@@ -1,0 +1,7 @@
+.env
+users.json
+venv/
+__pycache__/
+*.pyc
+model/*.pkl
+desktop.ini

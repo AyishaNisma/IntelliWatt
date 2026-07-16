@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | ESG Report</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+    <div class="sidebar-logo">
+        <div class="logo-icon">⚡</div>
+        <span>IntelliWatt</span>
+    </div>
+
+    <div class="user-role-box">
+        <p>{{ current_user_name }}</p>
+        <span>{{ current_user_role }}</span>
+    </div>
+
+    <div class="sidebar-menu">
+
+        {% if current_user_role in ["Admin", "Faculty"] %}
+        <a class="{% if request.endpoint == 'dashboard' %}active{% endif %}" href="/dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Overview
+        </a>
+
+        <a class="{% if request.endpoint == 'prediction' %}active{% endif %}" href="/prediction">
+            <i data-lucide="brain"></i>
+            Prediction
+        </a>
+
+        <a class="{% if request.endpoint == 'analytics' %}active{% endif %}" href="/analytics">
+            <i data-lucide="bar-chart-3"></i>
+            Analytics
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'campus' %}active{% endif %}" href="/campus">
+            <i data-lucide="map"></i>
+            Campus Map
+        </a>
+
+        {% if current_user_role == "Admin" %}
+        <a class="{% if request.endpoint == 'report' %}active{% endif %}" href="/report">
+            <i data-lucide="file-text"></i>
+            ESG Report
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'wattson' %}active{% endif %}" href="/wattson">
+            <i data-lucide="bot"></i>
+            Wattson AI
+        </a>
+
+        <a href="/logout" class="logout-link">
+            <i data-lucide="log-out"></i>
+            Back to Home
+        </a>
+
+    </div>
+</aside>
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+    <div>
+        <p class="eyebrow">Admin Access</p>
+        <h1>ESG Impact Report</h1>
+        <span>
+            Sustainability performance, carbon impact, and energy optimization recommendations.
+        </span>
+    </div>
+
+    <a href="/download-report" class="report-btn">
+        <i data-lucide="download"></i>
+        Download PDF
+    </a>
+</header>
+        <section class="report-metrics-grid">
+            <div class="report-metric-card">
+                <div class="kpi-icon green">
+                    <i data-lucide="zap"></i>
+                </div>
+                <p>Total Energy Used</p>
+                <h2>{{ report_data.total_energy }} kWh</h2>
+                <span class="warning">{{ report_data.latest_month }} Campus Usage</span>
+            </div>
+
+            <div class="report-metric-card">
+                <div class="kpi-icon blue">
+                    <i data-lucide="cloud"></i>
+                </div>
+                <p>Carbon Emission</p>
+                <h2>{{ report_data.total_carbon_tons }} tons</h2>
+                <span class="danger">CO₂ Equivalent</span>
+            </div>
+
+            <div class="report-metric-card">
+                <div class="kpi-icon amber">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <p>Sustainability Score</p>
+                <h2>{{ report_data.sustainability_score }}/100</h2>
+                <span class="positive">Dataset Based</span>
+            </div>
+
+            <div class="report-metric-card">
+                <div class="kpi-icon green">
+                    <i data-lucide="trending-down"></i>
+                </div>
+                <p>Potential Energy Saving</p>
+                <h2>{{ report_data.potential_saving_percent }}%</h2>
+                <span class="positive">With AI Recommendations</span>
+            </div>
+        </section>
+
+        <section class="report-content-grid">
+
+            <div class="report-document-card">
+                <div class="report-document-header">
+                    <div>
+                        <h2>IntelliWatt ESG Report</h2>
+                        <p>
+                            AI-Powered Smart Energy Management for Sustainable Campus Operations
+                        </p>
+                    </div>
+
+                    <div class="report-badge">
+                        <i data-lucide="leaf"></i>
+                        Green Campus
+                    </div>
+                </div>
+
+                <div class="report-section">
+                    <h3>1. Energy Performance Summary</h3>
+                    <p>
+                        In {{ report_data.latest_month }} {{ report_data.latest_year }},
+                        the campus recorded a total energy consumption of
+                        <strong>{{ report_data.total_energy }} kWh</strong>.
+                        The highest energy usage was observed in
+                        <strong>{{ report_data.highest_department }}</strong>,
+                        while <strong>{{ report_data.best_department }}</strong>
+                        showed the most efficient energy performance.
+                    </p>
+                </div>
+
+                <div class="report-section">
+                    <h3>2. Carbon Footprint Summary</h3>
+                    <p>
+                        The estimated carbon emission for the selected month is
+                        <strong>{{ report_data.total_carbon_tons }} tons CO₂</strong>.
+                        By applying AI-based recommendations, the campus can potentially
+                        reduce energy wastage by approximately
+                        <strong>{{ report_data.potential_saving_percent }}%</strong>.
+                    </p>
+                </div>
+
+                <div class="report-section">
+                    <h3>3. Department-wise Findings</h3>
+
+                    <div class="report-table">
+                        <div class="report-row report-head">
+                            <span>Department</span>
+                            <span>Usage</span>
+                            <span>Status</span>
+                        </div>
+
+                        {% for item in report_data.department_findings %}
+                        <div class="report-row">
+                            <span>{{ item.department }}</span>
+                            <span>{{ item.usage }} kWh</span>
+
+                            {% if item.status == "High" %}
+                                <strong class="high">High</strong>
+                            {% elif item.status == "Moderate" %}
+                                <strong class="moderate">Moderate</strong>
+                            {% else %}
+                                <strong class="efficient">Efficient</strong>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="report-section">
+                    <h3>4. Wattson AI Recommendations</h3>
+
+                    <div class="recommendation-list">
+                        {% for recommendation in report_data.recommendations %}
+                        <div>
+                            <i data-lucide="check-circle"></i>
+                            <p>{{ recommendation }}</p>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+
+            <div class="report-side-column">
+
+                <div class="report-small-card">
+                    <div class="card-title">
+                        <h3>ESG Score Breakdown</h3>
+                        <p>Campus sustainability performance indicators.</p>
+                    </div>
+
+                    <div class="score-list">
+                        <div>
+                            <span>Energy Efficiency</span>
+                            <strong>{{ report_data.energy_efficiency }}%</strong>
+                        </div>
+                        <div class="score-bar">
+                            <b style="width: {{ report_data.energy_efficiency }}%;"></b>
+                        </div>
+
+                        <div>
+                            <span>Carbon Performance</span>
+                            <strong>{{ report_data.carbon_performance }}%</strong>
+                        </div>
+                        <div class="score-bar">
+                            <b style="width: {{ report_data.carbon_performance }}%;"></b>
+                        </div>
+
+                        <div>
+                            <span>Occupancy Utilization</span>
+                            <strong>{{ report_data.occupancy_utilization }}%</strong>
+                        </div>
+                        <div class="score-bar">
+                            <b style="width: {{ report_data.occupancy_utilization }}%;"></b>
+                        </div>
+
+                        <div>
+                            <span>Student Engagement</span>
+                            <strong>{{ report_data.student_engagement }}%</strong>
+                        </div>
+                        <div class="score-bar">
+                            <b style="width: {{ report_data.student_engagement }}%;"></b>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-small-card">
+                    <div class="card-title">
+                        <h3>Impact Highlights</h3>
+                        <p>Estimated monthly sustainability impact.</p>
+                    </div>
+
+                    <div class="impact-list">
+                        {% for impact in report_data.impact_highlights %}
+                        <div>
+                            <i data-lucide="leaf"></i>
+                            <span>{{ impact }}</span>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="report-small-card">
+                    <div class="card-title">
+                        <h3>Priority Blocks</h3>
+                        <p>Top departments requiring energy optimization.</p>
+                    </div>
+
+                    <div class="building-list">
+                        {% for dept in report_data.high_usage_departments %}
+                        <div class="building-row">
+                            <span>{{ dept.department }}</span>
+
+                            {% if dept.status == "High" %}
+                                <strong class="high">{{ dept.usage }} kWh</strong>
+                            {% elif dept.status == "Moderate" %}
+                                <strong class="moderate">{{ dept.usage }} kWh</strong>
+                            {% else %}
+                                <strong class="efficient">{{ dept.usage }} kWh</strong>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

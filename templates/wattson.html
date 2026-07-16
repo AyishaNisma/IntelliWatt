@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Wattson AI Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+    <div class="sidebar-logo">
+        <div class="logo-icon">⚡</div>
+        <span>IntelliWatt</span>
+    </div>
+
+    <div class="user-role-box">
+        <p>{{ current_user_name }}</p>
+        <span>{{ current_user_role }}</span>
+    </div>
+
+    <div class="sidebar-menu">
+
+        {% if current_user_role in ["Admin", "Faculty"] %}
+        <a class="{% if request.endpoint == 'dashboard' %}active{% endif %}" href="/dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Overview
+        </a>
+
+        <a class="{% if request.endpoint == 'prediction' %}active{% endif %}" href="/prediction">
+            <i data-lucide="brain"></i>
+            Prediction
+        </a>
+
+        <a class="{% if request.endpoint == 'analytics' %}active{% endif %}" href="/analytics">
+            <i data-lucide="bar-chart-3"></i>
+            Analytics
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'campus' %}active{% endif %}" href="/campus">
+            <i data-lucide="map"></i>
+            Campus Map
+        </a>
+
+        {% if current_user_role == "Admin" %}
+        <a class="{% if request.endpoint == 'report' %}active{% endif %}" href="/report">
+            <i data-lucide="file-text"></i>
+            ESG Report
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'wattson' %}active{% endif %}" href="/wattson">
+            <i data-lucide="bot"></i>
+            Wattson AI
+        </a>
+
+        <a href="/logout" class="logout-link">
+            <i data-lucide="log-out"></i>
+            Back to Home
+        </a>
+
+    </div>
+</aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-header">
+    <div>
+        <p class="eyebrow">{{ current_user_role }} Assistant</p>
+        <h1>Wattson AI Assistant</h1>
+        <span>
+            Ask campus energy, carbon footprint, sustainability, and ESG-related questions.
+        </span>
+    </div>
+</header>
+
+        <section class="wattson-layout">
+            <div class="wattson-chat-card">
+                <div class="wattson-header">
+                    <div class="wattson-avatar">🤖</div>
+                    <div>
+                        <h3>Wattson</h3>
+                        <p>AI-powered sustainability assistant for IntelliWatt</p>
+                    </div>
+                </div>
+
+                <div class="chat-box" id="chatBox">
+                    <div class="message bot-message">
+                        <strong>Wattson</strong>
+                        <p>
+                            Hello! I can help you understand campus energy usage, carbon emissions,
+                            sustainability score, and department-wise performance.
+                        </p>
+                    </div>
+                </div>
+
+                <form class="chat-input-area" id="wattsonForm">
+                    <input
+                        type="text"
+                        id="wattsonInput"
+                        placeholder="Ask Wattson anything about campus energy..."
+                        required
+                    />
+                    <button type="submit">
+                        <i data-lucide="send"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="suggestion-panel">
+                <div class="card-title">
+                    <h3>Suggested Questions</h3>
+                    <p>Click any question to ask Wattson quickly.</p>
+                </div>
+
+                <button class="suggestion-btn">Which department used the most energy?</button>
+                <button class="suggestion-btn">What is our carbon emission?</button>
+                <button class="suggestion-btn">How can we reduce energy usage?</button>
+                <button class="suggestion-btn">Which block is most efficient?</button>
+                <button class="suggestion-btn">What is the sustainability score?</button>
+                <button class="suggestion-btn">Give me a sustainability summary.</button>
+
+                <div class="ai-recommendation wattson-note">
+                    <h4>Note</h4>
+                    <p>
+                       Wattson uses dataset-grounded AI with a fallback rule-based system for reliable sustainability insights.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

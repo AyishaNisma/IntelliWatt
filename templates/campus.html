@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Campus Map</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+    <div class="sidebar-logo">
+        <div class="logo-icon">⚡</div>
+        <span>IntelliWatt</span>
+    </div>
+
+    <div class="user-role-box">
+        <p>{{ current_user_name }}</p>
+        <span>{{ current_user_role }}</span>
+    </div>
+
+    <div class="sidebar-menu">
+
+        {% if current_user_role in ["Admin", "Faculty"] %}
+        <a class="{% if request.endpoint == 'dashboard' %}active{% endif %}" href="/dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Overview
+        </a>
+
+        <a class="{% if request.endpoint == 'prediction' %}active{% endif %}" href="/prediction">
+            <i data-lucide="brain"></i>
+            Prediction
+        </a>
+
+        <a class="{% if request.endpoint == 'analytics' %}active{% endif %}" href="/analytics">
+            <i data-lucide="bar-chart-3"></i>
+            Analytics
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'campus' %}active{% endif %}" href="/campus">
+            <i data-lucide="map"></i>
+            Campus Map
+        </a>
+
+        {% if current_user_role == "Admin" %}
+        <a class="{% if request.endpoint == 'report' %}active{% endif %}" href="/report">
+            <i data-lucide="file-text"></i>
+            ESG Report
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'wattson' %}active{% endif %}" href="/wattson">
+            <i data-lucide="bot"></i>
+            Wattson AI
+        </a>
+
+        <a href="/logout" class="logout-link">
+            <i data-lucide="log-out"></i>
+            Back to Home
+        </a>
+
+    </div>
+</aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-header">
+    <div>
+        <p class="eyebrow">{{ current_user_role }} View</p>
+        <h1>Smart Campus Energy Map</h1>
+        <span>
+            Explore department-wise energy consumption, carbon emissions, and sustainability status.
+        </span>
+    </div>
+</header>
+
+        <section class="campus-layout">
+            <div class="campus-map-card">
+                <div class="campus-legend">
+                    <span><b class="legend-dot efficient-bg"></b> Efficient</span>
+                    <span><b class="legend-dot moderate-bg"></b> Moderate</span>
+                    <span><b class="legend-dot high-bg"></b> High Usage</span>
+                </div>
+
+                <div class="digital-campus-map">
+                    <div class="campus-path horizontal"></div>
+                    <div class="campus-path vertical"></div>
+
+                    <div class="central-green">
+                        <span>Central Green</span>
+                    </div>
+
+                    {% for building in campus_data.buildings %}
+                    <button
+                        class="building-node {{ building.building_class }} {{ building.position_class }}"
+                        data-name="{{ building.name }}"
+                        data-energy="{{ building.energy }}"
+                        data-carbon="{{ building.carbon }}"
+                        data-occupancy="{{ building.occupancy }}"
+                        data-status="{{ building.status }}"
+                        data-recommendation="{{ building.recommendation }}"
+                    >
+                        <i data-lucide="{{ building.icon }}"></i>
+                        <span>{{ building.display_name }}</span>
+                    </button>
+                    {% endfor %}
+                </div>
+            </div>
+
+            {% set selected = campus_data.default_building %}
+
+            <div class="building-detail-card">
+                <p class="eyebrow">Building Details</p>
+
+                <h2 id="buildingName">{{ selected.name }}</h2>
+
+                <span id="buildingStatus" class="building-status {{ selected.status_class }}">
+                    {{ selected.status }}
+                </span>
+
+                <div class="building-metrics">
+                    <div>
+                        <p>Energy Usage</p>
+                        <h3 id="buildingEnergy">{{ selected.energy }}</h3>
+                    </div>
+
+                    <div>
+                        <p>Carbon Emission</p>
+                        <h3 id="buildingCarbon">{{ selected.carbon }}</h3>
+                    </div>
+
+                    <div>
+                        <p>Occupancy</p>
+                        <h3 id="buildingOccupancy">{{ selected.occupancy }}</h3>
+                    </div>
+                </div>
+
+                <div class="ai-recommendation">
+                    <h4>Wattson Recommendation</h4>
+                    <p id="buildingRecommendation">
+                        {{ selected.recommendation }}
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

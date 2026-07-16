@@ -1,0 +1,397 @@
+Year,Month,Month_Number,Department,Building_Type,Occupancy,Working_Days,Previous_Month_Consumption,Temperature_C,Peak_Usage_Hours,Energy_Consumption_kWh,Carbon_Emission_kg
+2024,January,1,AI & ML Block,Academic Block,284,22,6200.0,23.92,9 AM - 5 PM,7543.52,6185.69
+2024,February,2,AI & ML Block,Academic Block,297,20,7543.52,26.77,9 AM - 5 PM,7513.49,6161.06
+2024,March,3,AI & ML Block,Academic Block,240,23,7513.49,30.18,9 AM - 5 PM,7592.1,6225.52
+2024,April,4,AI & ML Block,Academic Block,267,22,7592.1,32.27,9 AM - 5 PM,8684.01,7120.89
+2024,May,5,AI & ML Block,Academic Block,234,23,8684.01,32.33,9 AM - 5 PM,8210.28,6732.43
+2024,June,6,AI & ML Block,Academic Block,249,22,8210.28,26.79,9 AM - 5 PM,7945.89,6515.63
+2024,July,7,AI & ML Block,Academic Block,290,23,7945.89,27.11,9 AM - 5 PM,7942.78,6513.08
+2024,August,8,AI & ML Block,Academic Block,246,22,7942.78,28.16,9 AM - 5 PM,7542.42,6184.78
+2024,September,9,AI & ML Block,Academic Block,281,21,7542.42,27.18,9 AM - 5 PM,7377.0,6049.14
+2024,October,10,AI & ML Block,Academic Block,294,23,7377.0,26.64,9 AM - 5 PM,8176.11,6704.41
+2024,November,11,AI & ML Block,Academic Block,252,21,8176.11,25.13,9 AM - 5 PM,7516.24,6163.32
+2024,December,12,AI & ML Block,Academic Block,279,20,7516.24,24.4,9 AM - 5 PM,7221.27,5921.44
+2025,January,1,AI & ML Block,Academic Block,235,22,7221.27,26.47,9 AM - 5 PM,8021.43,6577.57
+2025,February,2,AI & ML Block,Academic Block,239,20,8021.43,27.8,9 AM - 5 PM,8107.88,6648.46
+2025,March,3,AI & ML Block,Academic Block,223,23,8107.88,29.3,9 AM - 5 PM,7595.19,6228.06
+2025,April,4,AI & ML Block,Academic Block,269,22,7595.19,31.14,9 AM - 5 PM,8565.08,7023.37
+2025,May,5,AI & ML Block,Academic Block,299,23,8565.08,32.29,9 AM - 5 PM,8263.85,6776.36
+2025,June,6,AI & ML Block,Academic Block,267,22,8263.85,27.79,9 AM - 5 PM,8037.16,6590.47
+2025,July,7,AI & ML Block,Academic Block,239,23,8037.16,27.03,9 AM - 5 PM,8142.94,6677.21
+2025,August,8,AI & ML Block,Academic Block,294,22,8142.94,25.98,9 AM - 5 PM,7833.14,6423.17
+2025,September,9,AI & ML Block,Academic Block,226,21,7833.14,29.49,9 AM - 5 PM,7826.99,6418.13
+2025,October,10,AI & ML Block,Academic Block,268,23,7826.99,27.54,9 AM - 5 PM,7830.19,6420.76
+2025,November,11,AI & ML Block,Academic Block,267,21,7830.19,26.42,9 AM - 5 PM,7270.21,5961.57
+2025,December,12,AI & ML Block,Academic Block,234,20,7270.21,24.67,9 AM - 5 PM,6755.53,5539.53
+2026,January,1,AI & ML Block,Academic Block,263,22,6755.53,26.24,9 AM - 5 PM,7641.87,6266.33
+2026,February,2,AI & ML Block,Academic Block,275,20,7641.87,25.96,9 AM - 5 PM,7885.85,6466.4
+2026,March,3,AI & ML Block,Academic Block,287,23,7885.85,28.5,9 AM - 5 PM,8128.8,6665.62
+2026,April,4,AI & ML Block,Academic Block,230,22,8128.8,33.46,9 AM - 5 PM,7897.13,6475.65
+2026,May,5,AI & ML Block,Academic Block,241,23,7897.13,31.74,9 AM - 5 PM,7733.94,6341.83
+2026,June,6,AI & ML Block,Academic Block,226,22,7733.94,28.8,9 AM - 5 PM,8255.59,6769.58
+2026,July,7,AI & ML Block,Academic Block,302,23,8255.59,27.08,9 AM - 5 PM,7754.47,6358.67
+2026,August,8,AI & ML Block,Academic Block,239,22,7754.47,27.69,9 AM - 5 PM,7992.9,6554.18
+2026,September,9,AI & ML Block,Academic Block,255,21,7992.9,27.62,9 AM - 5 PM,7731.07,6339.48
+2026,October,10,AI & ML Block,Academic Block,242,23,7731.07,25.56,9 AM - 5 PM,7625.84,6253.19
+2026,November,11,AI & ML Block,Academic Block,239,21,7625.84,26.39,9 AM - 5 PM,7113.17,5832.8
+2026,December,12,AI & ML Block,Academic Block,223,20,7113.17,24.04,9 AM - 5 PM,6648.0,5451.36
+2024,January,1,Computer Science Block,Academic Block,276,22,6900.0,26.31,9 AM - 5 PM,8724.24,7153.88
+2024,February,2,Computer Science Block,Academic Block,279,20,8724.24,26.72,9 AM - 5 PM,9268.54,7600.2
+2024,March,3,Computer Science Block,Academic Block,297,23,9268.54,29.9,9 AM - 5 PM,8854.84,7260.97
+2024,April,4,Computer Science Block,Academic Block,319,22,8854.84,30.68,9 AM - 5 PM,9616.68,7885.68
+2024,May,5,Computer Science Block,Academic Block,340,23,9616.68,32.07,9 AM - 5 PM,9826.44,8057.68
+2024,June,6,Computer Science Block,Academic Block,273,22,9826.44,29.12,9 AM - 5 PM,8812.03,7225.86
+2024,July,7,Computer Science Block,Academic Block,340,23,8812.03,25.65,9 AM - 5 PM,9026.87,7402.03
+2024,August,8,Computer Science Block,Academic Block,350,22,9026.87,28.05,9 AM - 5 PM,10246.39,8402.04
+2024,September,9,Computer Science Block,Academic Block,302,21,10246.39,29.21,9 AM - 5 PM,8815.52,7228.73
+2024,October,10,Computer Science Block,Academic Block,352,23,8815.52,27.85,9 AM - 5 PM,8575.81,7032.16
+2024,November,11,Computer Science Block,Academic Block,323,21,8575.81,26.85,9 AM - 5 PM,8649.7,7092.75
+2024,December,12,Computer Science Block,Academic Block,270,20,8649.7,25.41,9 AM - 5 PM,9151.92,7504.57
+2025,January,1,Computer Science Block,Academic Block,261,22,9151.92,23.65,9 AM - 5 PM,9359.52,7674.81
+2025,February,2,Computer Science Block,Academic Block,339,20,9359.52,28.38,9 AM - 5 PM,8963.25,7349.86
+2025,March,3,Computer Science Block,Academic Block,261,23,8963.25,31.09,9 AM - 5 PM,9567.47,7845.33
+2025,April,4,Computer Science Block,Academic Block,343,22,9567.47,32.28,9 AM - 5 PM,9205.15,7548.22
+2025,May,5,Computer Science Block,Academic Block,320,23,9205.15,32.45,9 AM - 5 PM,9448.87,7748.07
+2025,June,6,Computer Science Block,Academic Block,325,22,9448.87,27.69,9 AM - 5 PM,8553.15,7013.58
+2025,July,7,Computer Science Block,Academic Block,300,23,8553.15,28.31,9 AM - 5 PM,10047.58,8239.02
+2025,August,8,Computer Science Block,Academic Block,353,22,10047.58,25.72,9 AM - 5 PM,9323.48,7645.25
+2025,September,9,Computer Science Block,Academic Block,268,21,9323.48,26.71,9 AM - 5 PM,8619.96,7068.37
+2025,October,10,Computer Science Block,Academic Block,270,23,8619.96,27.61,9 AM - 5 PM,8677.45,7115.51
+2025,November,11,Computer Science Block,Academic Block,334,21,8677.45,26.5,9 AM - 5 PM,9530.01,7814.61
+2025,December,12,Computer Science Block,Academic Block,320,20,9530.01,22.9,9 AM - 5 PM,8917.32,7312.2
+2026,January,1,Computer Science Block,Academic Block,328,22,8917.32,24.35,9 AM - 5 PM,9061.4,7430.35
+2026,February,2,Computer Science Block,Academic Block,275,20,9061.4,26.29,9 AM - 5 PM,8999.12,7379.28
+2026,March,3,Computer Science Block,Academic Block,344,23,8999.12,30.4,9 AM - 5 PM,9267.21,7599.11
+2026,April,4,Computer Science Block,Academic Block,288,22,9267.21,33.44,9 AM - 5 PM,8637.98,7083.14
+2026,May,5,Computer Science Block,Academic Block,309,23,8637.98,31.53,9 AM - 5 PM,9672.58,7931.52
+2026,June,6,Computer Science Block,Academic Block,323,22,9672.58,26.61,9 AM - 5 PM,9373.42,7686.2
+2026,July,7,Computer Science Block,Academic Block,269,23,9373.42,26.42,9 AM - 5 PM,8860.79,7265.85
+2026,August,8,Computer Science Block,Academic Block,275,22,8860.79,25.81,9 AM - 5 PM,9294.42,7621.42
+2026,September,9,Computer Science Block,Academic Block,295,21,9294.42,26.96,9 AM - 5 PM,9741.61,7988.12
+2026,October,10,Computer Science Block,Academic Block,351,23,9741.61,28.14,9 AM - 5 PM,9434.14,7735.99
+2026,November,11,Computer Science Block,Academic Block,346,21,9434.14,25.74,9 AM - 5 PM,8313.78,6817.3
+2026,December,12,Computer Science Block,Academic Block,335,20,8313.78,24.86,9 AM - 5 PM,9416.89,7721.85
+2024,January,1,ECE Block,Academic Block,207,22,6100.0,24.1,9 AM - 5 PM,7003.95,5743.24
+2024,February,2,ECE Block,Academic Block,268,20,7003.95,26.17,9 AM - 5 PM,7526.74,6171.93
+2024,March,3,ECE Block,Academic Block,229,23,7526.74,31.4,9 AM - 5 PM,8081.8,6627.08
+2024,April,4,ECE Block,Academic Block,244,22,8081.8,33.03,9 AM - 5 PM,7653.86,6276.17
+2024,May,5,ECE Block,Academic Block,213,23,7653.86,32.04,9 AM - 5 PM,8278.74,6788.57
+2024,June,6,ECE Block,Academic Block,251,22,8278.74,28.86,9 AM - 5 PM,6904.55,5661.73
+2024,July,7,ECE Block,Academic Block,244,23,6904.55,27.23,9 AM - 5 PM,7737.81,6345.0
+2024,August,8,ECE Block,Academic Block,238,22,7737.81,27.92,9 AM - 5 PM,6954.04,5702.31
+2024,September,9,ECE Block,Academic Block,262,21,6954.04,27.59,9 AM - 5 PM,8064.95,6613.26
+2024,October,10,ECE Block,Academic Block,276,23,8064.95,27.49,9 AM - 5 PM,7738.06,6345.21
+2024,November,11,ECE Block,Academic Block,227,21,7738.06,25.73,9 AM - 5 PM,7024.51,5760.1
+2024,December,12,ECE Block,Academic Block,247,20,7024.51,24.49,9 AM - 5 PM,7256.44,5950.28
+2025,January,1,ECE Block,Academic Block,275,22,7256.44,24.4,9 AM - 5 PM,7752.46,6357.02
+2025,February,2,ECE Block,Academic Block,228,20,7752.46,27.86,9 AM - 5 PM,7795.19,6392.06
+2025,March,3,ECE Block,Academic Block,240,23,7795.19,29.14,9 AM - 5 PM,8305.77,6810.73
+2025,April,4,ECE Block,Academic Block,280,22,8305.77,32.48,9 AM - 5 PM,8512.31,6980.09
+2025,May,5,ECE Block,Academic Block,254,23,8512.31,33.96,9 AM - 5 PM,7703.5,6316.87
+2025,June,6,ECE Block,Academic Block,221,22,7703.5,26.57,9 AM - 5 PM,7414.11,6079.57
+2025,July,7,ECE Block,Academic Block,252,23,7414.11,26.87,9 AM - 5 PM,7991.8,6553.28
+2025,August,8,ECE Block,Academic Block,260,22,7991.8,26.7,9 AM - 5 PM,8015.01,6572.31
+2025,September,9,ECE Block,Academic Block,204,21,8015.01,28.81,9 AM - 5 PM,7346.52,6024.15
+2025,October,10,ECE Block,Academic Block,221,23,7346.52,27.59,9 AM - 5 PM,7521.08,6167.29
+2025,November,11,ECE Block,Academic Block,223,21,7521.08,25.87,9 AM - 5 PM,6847.7,5615.11
+2025,December,12,ECE Block,Academic Block,282,20,6847.7,25.35,9 AM - 5 PM,7463.5,6120.07
+2026,January,1,ECE Block,Academic Block,260,22,7463.5,25.99,9 AM - 5 PM,7610.45,6240.57
+2026,February,2,ECE Block,Academic Block,216,20,7610.45,26.85,9 AM - 5 PM,7615.68,6244.86
+2026,March,3,ECE Block,Academic Block,225,23,7615.68,29.95,9 AM - 5 PM,8141.57,6676.09
+2026,April,4,ECE Block,Academic Block,210,22,8141.57,31.32,9 AM - 5 PM,7366.12,6040.22
+2026,May,5,ECE Block,Academic Block,210,23,7366.12,32.65,9 AM - 5 PM,7948.23,6517.55
+2026,June,6,ECE Block,Academic Block,209,22,7948.23,28.13,9 AM - 5 PM,7498.13,6148.47
+2026,July,7,ECE Block,Academic Block,269,23,7498.13,27.81,9 AM - 5 PM,7237.7,5934.91
+2026,August,8,ECE Block,Academic Block,273,22,7237.7,26.93,9 AM - 5 PM,7541.18,6183.77
+2026,September,9,ECE Block,Academic Block,234,21,7541.18,29.01,9 AM - 5 PM,7135.45,5851.07
+2026,October,10,ECE Block,Academic Block,247,23,7135.45,26.16,9 AM - 5 PM,7893.87,6472.97
+2026,November,11,ECE Block,Academic Block,242,21,7893.87,26.51,9 AM - 5 PM,6677.79,5475.79
+2026,December,12,ECE Block,Academic Block,270,20,6677.79,25.44,9 AM - 5 PM,7630.77,6257.23
+2024,January,1,EEE Block,Academic Block,215,22,5900.0,23.58,9 AM - 5 PM,6759.17,5542.52
+2024,February,2,EEE Block,Academic Block,249,20,6759.17,26.28,9 AM - 5 PM,7184.18,5891.03
+2024,March,3,EEE Block,Academic Block,210,23,7184.18,29.64,9 AM - 5 PM,7111.73,5831.62
+2024,April,4,EEE Block,Academic Block,192,22,7111.73,32.12,9 AM - 5 PM,7145.16,5859.03
+2024,May,5,EEE Block,Academic Block,191,23,7145.16,31.62,9 AM - 5 PM,7137.81,5853.0
+2024,June,6,EEE Block,Academic Block,201,22,7137.81,26.96,9 AM - 5 PM,7224.04,5923.71
+2024,July,7,EEE Block,Academic Block,195,23,7224.04,26.9,9 AM - 5 PM,7068.57,5796.23
+2024,August,8,EEE Block,Academic Block,199,22,7068.57,27.74,9 AM - 5 PM,7240.54,5937.24
+2024,September,9,EEE Block,Academic Block,198,21,7240.54,28.24,9 AM - 5 PM,6955.95,5703.88
+2024,October,10,EEE Block,Academic Block,252,23,6955.95,28.32,9 AM - 5 PM,6893.34,5652.54
+2024,November,11,EEE Block,Academic Block,237,21,6893.34,24.81,9 AM - 5 PM,6276.26,5146.53
+2024,December,12,EEE Block,Academic Block,230,20,6276.26,25.45,9 AM - 5 PM,6737.66,5524.88
+2025,January,1,EEE Block,Academic Block,218,22,6737.66,25.02,9 AM - 5 PM,6626.55,5433.77
+2025,February,2,EEE Block,Academic Block,217,20,6626.55,26.8,9 AM - 5 PM,6367.84,5221.63
+2025,March,3,EEE Block,Academic Block,247,23,6367.84,29.81,9 AM - 5 PM,7588.32,6222.42
+2025,April,4,EEE Block,Academic Block,234,22,7588.32,33.26,9 AM - 5 PM,7966.33,6532.39
+2025,May,5,EEE Block,Academic Block,246,23,7966.33,32.47,9 AM - 5 PM,7650.23,6273.19
+2025,June,6,EEE Block,Academic Block,193,22,7650.23,27.23,9 AM - 5 PM,7370.9,6044.14
+2025,July,7,EEE Block,Academic Block,235,23,7370.9,26.98,9 AM - 5 PM,7300.92,5986.75
+2025,August,8,EEE Block,Academic Block,202,22,7300.92,26.52,9 AM - 5 PM,6771.08,5552.29
+2025,September,9,EEE Block,Academic Block,207,21,6771.08,29.34,9 AM - 5 PM,7196.32,5900.98
+2025,October,10,EEE Block,Academic Block,216,23,7196.32,26.22,9 AM - 5 PM,6592.34,5405.72
+2025,November,11,EEE Block,Academic Block,222,21,6592.34,24.78,9 AM - 5 PM,7039.8,5772.64
+2025,December,12,EEE Block,Academic Block,204,20,7039.8,23.61,9 AM - 5 PM,6496.77,5327.35
+2026,January,1,EEE Block,Academic Block,217,22,6496.77,24.49,9 AM - 5 PM,7302.95,5988.42
+2026,February,2,EEE Block,Academic Block,209,20,7302.95,27.66,9 AM - 5 PM,7165.09,5875.37
+2026,March,3,EEE Block,Academic Block,225,23,7165.09,29.06,9 AM - 5 PM,7059.61,5788.88
+2026,April,4,EEE Block,Academic Block,207,22,7059.61,32.78,9 AM - 5 PM,7555.31,6195.35
+2026,May,5,EEE Block,Academic Block,194,23,7555.31,32.18,9 AM - 5 PM,7366.11,6040.21
+2026,June,6,EEE Block,Academic Block,238,22,7366.11,26.64,9 AM - 5 PM,6715.28,5506.53
+2026,July,7,EEE Block,Academic Block,237,23,6715.28,28.11,9 AM - 5 PM,6944.47,5694.47
+2026,August,8,EEE Block,Academic Block,187,22,6944.47,26.94,9 AM - 5 PM,6755.4,5539.43
+2026,September,9,EEE Block,Academic Block,190,21,6755.4,27.93,9 AM - 5 PM,6604.51,5415.7
+2026,October,10,EEE Block,Academic Block,192,23,6604.51,25.66,9 AM - 5 PM,6707.19,5499.9
+2026,November,11,EEE Block,Academic Block,255,21,6707.19,25.24,9 AM - 5 PM,6724.33,5513.95
+2026,December,12,EEE Block,Academic Block,231,20,6724.33,23.18,9 AM - 5 PM,7293.66,5980.8
+2024,January,1,Mechanical Block,Workshop Block,287,22,7200.0,25.27,9 AM - 4 PM,9485.97,7778.5
+2024,February,2,Mechanical Block,Workshop Block,263,20,9485.97,27.72,9 AM - 4 PM,9312.9,7636.58
+2024,March,3,Mechanical Block,Workshop Block,234,23,9312.9,29.22,9 AM - 4 PM,9806.37,8041.22
+2024,April,4,Mechanical Block,Workshop Block,212,22,9806.37,32.28,9 AM - 4 PM,9709.85,7962.08
+2024,May,5,Mechanical Block,Workshop Block,236,23,9709.85,34.08,9 AM - 4 PM,9110.61,7470.7
+2024,June,6,Mechanical Block,Workshop Block,288,22,9110.61,28.38,9 AM - 4 PM,9841.29,8069.86
+2024,July,7,Mechanical Block,Workshop Block,228,23,9841.29,26.17,9 AM - 4 PM,10335.53,8475.13
+2024,August,8,Mechanical Block,Workshop Block,280,22,10335.53,26.0,9 AM - 4 PM,9776.03,8016.34
+2024,September,9,Mechanical Block,Workshop Block,280,21,9776.03,27.82,9 AM - 4 PM,9503.66,7793.0
+2024,October,10,Mechanical Block,Workshop Block,270,23,9503.66,27.0,9 AM - 4 PM,9954.19,8162.44
+2024,November,11,Mechanical Block,Workshop Block,261,21,9954.19,26.7,9 AM - 4 PM,9235.63,7573.22
+2024,December,12,Mechanical Block,Workshop Block,220,20,9235.63,25.01,9 AM - 4 PM,9087.39,7451.66
+2025,January,1,Mechanical Block,Workshop Block,214,22,9087.39,25.96,9 AM - 4 PM,9788.76,8026.78
+2025,February,2,Mechanical Block,Workshop Block,274,20,9788.76,27.45,9 AM - 4 PM,9103.96,7465.25
+2025,March,3,Mechanical Block,Workshop Block,260,23,9103.96,29.98,9 AM - 4 PM,9491.18,7782.77
+2025,April,4,Mechanical Block,Workshop Block,246,22,9491.18,30.81,9 AM - 4 PM,9713.59,7965.14
+2025,May,5,Mechanical Block,Workshop Block,269,23,9713.59,34.34,9 AM - 4 PM,9555.71,7835.68
+2025,June,6,Mechanical Block,Workshop Block,219,22,9555.71,26.85,9 AM - 4 PM,9172.54,7521.48
+2025,July,7,Mechanical Block,Workshop Block,280,23,9172.54,28.11,9 AM - 4 PM,10064.51,8252.9
+2025,August,8,Mechanical Block,Workshop Block,227,22,10064.51,27.77,9 AM - 4 PM,9546.56,7828.18
+2025,September,9,Mechanical Block,Workshop Block,216,21,9546.56,26.89,9 AM - 4 PM,9606.98,7877.72
+2025,October,10,Mechanical Block,Workshop Block,270,23,9606.98,28.42,9 AM - 4 PM,8941.6,7332.11
+2025,November,11,Mechanical Block,Workshop Block,271,21,8941.6,24.54,9 AM - 4 PM,9620.43,7888.75
+2025,December,12,Mechanical Block,Workshop Block,294,20,9620.43,23.88,9 AM - 4 PM,8917.15,7312.06
+2026,January,1,Mechanical Block,Workshop Block,225,22,8917.15,24.38,9 AM - 4 PM,9424.42,7728.02
+2026,February,2,Mechanical Block,Workshop Block,281,20,9424.42,26.23,9 AM - 4 PM,9813.13,8046.77
+2026,March,3,Mechanical Block,Workshop Block,228,23,9813.13,30.74,9 AM - 4 PM,9891.24,8110.82
+2026,April,4,Mechanical Block,Workshop Block,235,22,9891.24,31.74,9 AM - 4 PM,10385.8,8516.36
+2026,May,5,Mechanical Block,Workshop Block,212,23,10385.8,34.01,9 AM - 4 PM,10069.34,8256.86
+2026,June,6,Mechanical Block,Workshop Block,252,22,10069.34,28.12,9 AM - 4 PM,10454.34,8572.56
+2026,July,7,Mechanical Block,Workshop Block,275,23,10454.34,28.3,9 AM - 4 PM,9186.41,7532.86
+2026,August,8,Mechanical Block,Workshop Block,232,22,9186.41,28.07,9 AM - 4 PM,9918.75,8133.37
+2026,September,9,Mechanical Block,Workshop Block,273,21,9918.75,28.93,9 AM - 4 PM,9047.16,7418.67
+2026,October,10,Mechanical Block,Workshop Block,277,23,9047.16,25.96,9 AM - 4 PM,10221.39,8381.54
+2026,November,11,Mechanical Block,Workshop Block,292,21,10221.39,24.8,9 AM - 4 PM,8365.9,6860.04
+2026,December,12,Mechanical Block,Workshop Block,287,20,8365.9,22.93,9 AM - 4 PM,8494.21,6965.25
+2024,January,1,Civil Block,Academic Block,157,22,4700.0,24.3,10 AM - 4 PM,5524.19,4529.84
+2024,February,2,Civil Block,Academic Block,191,20,5524.19,28.06,10 AM - 4 PM,5350.09,4387.07
+2024,March,3,Civil Block,Academic Block,171,23,5350.09,30.78,10 AM - 4 PM,5427.51,4450.56
+2024,April,4,Civil Block,Academic Block,157,22,5427.51,33.26,10 AM - 4 PM,5126.36,4203.62
+2024,May,5,Civil Block,Academic Block,178,23,5126.36,33.4,10 AM - 4 PM,5230.43,4288.95
+2024,June,6,Civil Block,Academic Block,194,22,5230.43,26.64,10 AM - 4 PM,5075.91,4162.25
+2024,July,7,Civil Block,Academic Block,175,23,5075.91,27.09,10 AM - 4 PM,4716.67,3867.67
+2024,August,8,Civil Block,Academic Block,163,22,4716.67,27.33,10 AM - 4 PM,5240.22,4296.98
+2024,September,9,Civil Block,Academic Block,167,21,5240.22,26.93,10 AM - 4 PM,5165.73,4235.9
+2024,October,10,Civil Block,Academic Block,180,23,5165.73,28.2,10 AM - 4 PM,5141.3,4215.87
+2024,November,11,Civil Block,Academic Block,193,21,5141.3,25.83,10 AM - 4 PM,4988.63,4090.68
+2024,December,12,Civil Block,Academic Block,170,20,4988.63,24.57,10 AM - 4 PM,5044.71,4136.66
+2025,January,1,Civil Block,Academic Block,164,22,5044.71,24.95,10 AM - 4 PM,5165.83,4235.98
+2025,February,2,Civil Block,Academic Block,174,20,5165.83,27.6,10 AM - 4 PM,4682.01,3839.25
+2025,March,3,Civil Block,Academic Block,192,23,4682.01,30.2,10 AM - 4 PM,5459.58,4476.86
+2025,April,4,Civil Block,Academic Block,210,22,5459.58,32.74,10 AM - 4 PM,5968.86,4894.47
+2025,May,5,Civil Block,Academic Block,166,23,5968.86,32.16,10 AM - 4 PM,5420.55,4444.85
+2025,June,6,Civil Block,Academic Block,193,22,5420.55,28.48,10 AM - 4 PM,5131.01,4207.43
+2025,July,7,Civil Block,Academic Block,206,23,5131.01,26.43,10 AM - 4 PM,5141.76,4216.24
+2025,August,8,Civil Block,Academic Block,174,22,5141.76,28.23,10 AM - 4 PM,4715.83,3866.98
+2025,September,9,Civil Block,Academic Block,163,21,4715.83,28.12,10 AM - 4 PM,4849.77,3976.81
+2025,October,10,Civil Block,Academic Block,207,23,4849.77,26.27,10 AM - 4 PM,5007.74,4106.35
+2025,November,11,Civil Block,Academic Block,170,21,5007.74,26.91,10 AM - 4 PM,5190.3,4256.05
+2025,December,12,Civil Block,Academic Block,161,20,5190.3,25.08,10 AM - 4 PM,5188.92,4254.91
+2026,January,1,Civil Block,Academic Block,176,22,5188.92,25.17,10 AM - 4 PM,5389.3,4419.23
+2026,February,2,Civil Block,Academic Block,153,20,5389.3,26.86,10 AM - 4 PM,4961.66,4068.56
+2026,March,3,Civil Block,Academic Block,168,23,4961.66,30.42,10 AM - 4 PM,5693.55,4668.71
+2026,April,4,Civil Block,Academic Block,166,22,5693.55,33.15,10 AM - 4 PM,4763.64,3906.18
+2026,May,5,Civil Block,Academic Block,189,23,4763.64,33.41,10 AM - 4 PM,5411.1,4437.1
+2026,June,6,Civil Block,Academic Block,170,22,5411.1,26.92,10 AM - 4 PM,5372.09,4405.11
+2026,July,7,Civil Block,Academic Block,182,23,5372.09,28.16,10 AM - 4 PM,4719.69,3870.15
+2026,August,8,Civil Block,Academic Block,175,22,4719.69,27.59,10 AM - 4 PM,5003.08,4102.53
+2026,September,9,Civil Block,Academic Block,197,21,5003.08,27.74,10 AM - 4 PM,4964.42,4070.82
+2026,October,10,Civil Block,Academic Block,189,23,4964.42,26.34,10 AM - 4 PM,5184.36,4251.18
+2026,November,11,Civil Block,Academic Block,179,21,5184.36,27.07,10 AM - 4 PM,5032.44,4126.6
+2026,December,12,Civil Block,Academic Block,174,20,5032.44,24.43,10 AM - 4 PM,5034.84,4128.57
+2024,January,1,Library,Learning Space,146,22,3800.0,26.04,10 AM - 4 PM,3500.05,2870.04
+2024,February,2,Library,Learning Space,147,20,3500.05,28.41,10 AM - 4 PM,3605.76,2956.72
+2024,March,3,Library,Learning Space,148,23,3605.76,30.19,10 AM - 4 PM,3963.95,3250.44
+2024,April,4,Library,Learning Space,165,22,3963.95,32.94,10 AM - 4 PM,4131.09,3387.49
+2024,May,5,Library,Learning Space,143,23,4131.09,31.51,10 AM - 4 PM,3902.48,3200.03
+2024,June,6,Library,Learning Space,164,22,3902.48,26.83,10 AM - 4 PM,4085.74,3350.31
+2024,July,7,Library,Learning Space,154,23,4085.74,27.27,10 AM - 4 PM,3645.84,2989.59
+2024,August,8,Library,Learning Space,138,22,3645.84,27.08,10 AM - 4 PM,3616.61,2965.62
+2024,September,9,Library,Learning Space,159,21,3616.61,28.28,10 AM - 4 PM,3673.75,3012.47
+2024,October,10,Library,Learning Space,185,23,3673.75,27.85,10 AM - 4 PM,3714.47,3045.87
+2024,November,11,Library,Learning Space,160,21,3714.47,24.68,10 AM - 4 PM,3916.26,3211.33
+2024,December,12,Library,Learning Space,158,20,3916.26,24.64,10 AM - 4 PM,3717.87,3048.65
+2025,January,1,Library,Learning Space,140,22,3717.87,23.7,10 AM - 4 PM,3574.36,2930.98
+2025,February,2,Library,Learning Space,166,20,3574.36,26.64,10 AM - 4 PM,3790.55,3108.25
+2025,March,3,Library,Learning Space,159,23,3790.55,28.8,10 AM - 4 PM,4189.41,3435.32
+2025,April,4,Library,Learning Space,170,22,4189.41,32.15,10 AM - 4 PM,4132.62,3388.75
+2025,May,5,Library,Learning Space,182,23,4132.62,33.98,10 AM - 4 PM,3915.06,3210.35
+2025,June,6,Library,Learning Space,141,22,3915.06,28.5,10 AM - 4 PM,3805.44,3120.46
+2025,July,7,Library,Learning Space,172,23,3805.44,25.77,10 AM - 4 PM,3999.96,3279.97
+2025,August,8,Library,Learning Space,141,22,3999.96,27.94,10 AM - 4 PM,3584.05,2938.92
+2025,September,9,Library,Learning Space,186,21,3584.05,28.51,10 AM - 4 PM,3716.64,3047.64
+2025,October,10,Library,Learning Space,171,23,3716.64,28.1,10 AM - 4 PM,3816.96,3129.91
+2025,November,11,Library,Learning Space,151,21,3816.96,24.81,10 AM - 4 PM,3506.02,2874.94
+2025,December,12,Library,Learning Space,170,20,3506.02,22.82,10 AM - 4 PM,3531.0,2895.42
+2026,January,1,Library,Learning Space,176,22,3531.0,25.92,10 AM - 4 PM,3851.78,3158.46
+2026,February,2,Library,Learning Space,179,20,3851.78,27.43,10 AM - 4 PM,4170.66,3419.94
+2026,March,3,Library,Learning Space,170,23,4170.66,28.59,10 AM - 4 PM,4059.25,3328.58
+2026,April,4,Library,Learning Space,152,22,4059.25,30.52,10 AM - 4 PM,3979.05,3262.82
+2026,May,5,Library,Learning Space,157,23,3979.05,33.4,10 AM - 4 PM,3869.09,3172.65
+2026,June,6,Library,Learning Space,164,22,3869.09,27.86,10 AM - 4 PM,3542.98,2905.24
+2026,July,7,Library,Learning Space,174,23,3542.98,27.2,10 AM - 4 PM,3806.73,3121.52
+2026,August,8,Library,Learning Space,144,22,3806.73,25.65,10 AM - 4 PM,3975.79,3260.15
+2026,September,9,Library,Learning Space,170,21,3975.79,27.83,10 AM - 4 PM,3573.41,2930.2
+2026,October,10,Library,Learning Space,163,23,3573.41,25.83,10 AM - 4 PM,3496.46,2867.1
+2026,November,11,Library,Learning Space,161,21,3496.46,24.64,10 AM - 4 PM,3918.75,3213.38
+2026,December,12,Library,Learning Space,138,20,3918.75,25.34,10 AM - 4 PM,3775.82,3096.17
+2024,January,1,Admin Block,Administrative Block,63,22,1917.1,24.99,10 AM - 5 PM,1717.85,1408.64
+2024,February,2,Admin Block,Administrative Block,65,20,1717.85,27.0,10 AM - 5 PM,1711.86,1403.73
+2024,March,3,Admin Block,Administrative Block,58,23,1711.86,28.63,10 AM - 5 PM,2061.78,1690.66
+2024,April,4,Admin Block,Administrative Block,58,22,2061.78,31.79,10 AM - 5 PM,1786.87,1465.23
+2024,May,5,Admin Block,Administrative Block,66,23,1786.87,31.56,10 AM - 5 PM,1908.84,1565.25
+2024,June,6,Admin Block,Administrative Block,78,22,1908.84,28.57,10 AM - 5 PM,1695.82,1390.57
+2024,July,7,Admin Block,Administrative Block,75,23,1695.82,27.27,10 AM - 5 PM,1645.02,1348.92
+2024,August,8,Admin Block,Administrative Block,76,22,1645.02,26.16,10 AM - 5 PM,1796.98,1473.52
+2024,September,9,Admin Block,Administrative Block,71,21,1796.98,27.08,10 AM - 5 PM,1624.27,1331.9
+2024,October,10,Admin Block,Administrative Block,78,23,1624.27,25.94,10 AM - 5 PM,1713.4,1404.99
+2024,November,11,Admin Block,Administrative Block,61,21,1713.4,26.78,10 AM - 5 PM,1566.44,1284.48
+2024,December,12,Admin Block,Administrative Block,78,20,1566.44,23.89,10 AM - 5 PM,1704.94,1398.05
+2025,January,1,Admin Block,Administrative Block,67,22,1704.94,25.19,10 AM - 5 PM,1906.44,1563.28
+2025,February,2,Admin Block,Administrative Block,64,20,1906.44,26.45,10 AM - 5 PM,1989.66,1631.52
+2025,March,3,Admin Block,Administrative Block,67,23,1989.66,29.32,10 AM - 5 PM,1771.84,1452.91
+2025,April,4,Admin Block,Administrative Block,58,22,1771.84,30.61,10 AM - 5 PM,1775.04,1455.53
+2025,May,5,Admin Block,Administrative Block,58,23,1775.04,34.07,10 AM - 5 PM,1926.43,1579.67
+2025,June,6,Admin Block,Administrative Block,65,22,1926.43,29.36,10 AM - 5 PM,1877.29,1539.38
+2025,July,7,Admin Block,Administrative Block,67,23,1877.29,27.46,10 AM - 5 PM,2012.85,1650.54
+2025,August,8,Admin Block,Administrative Block,68,22,2012.85,26.85,10 AM - 5 PM,1828.79,1499.61
+2025,September,9,Admin Block,Administrative Block,59,21,1828.79,26.62,10 AM - 5 PM,1809.98,1484.18
+2025,October,10,Admin Block,Administrative Block,66,23,1809.98,25.98,10 AM - 5 PM,1817.39,1490.26
+2025,November,11,Admin Block,Administrative Block,65,21,1817.39,26.54,10 AM - 5 PM,1755.99,1439.91
+2025,December,12,Admin Block,Administrative Block,71,20,1755.99,22.78,10 AM - 5 PM,1662.94,1363.61
+2026,January,1,Admin Block,Administrative Block,62,22,1662.94,26.39,10 AM - 5 PM,1829.7,1500.35
+2026,February,2,Admin Block,Administrative Block,64,20,1829.7,25.92,10 AM - 5 PM,1889.9,1549.72
+2026,March,3,Admin Block,Administrative Block,71,23,1889.9,28.89,10 AM - 5 PM,1813.1,1486.74
+2026,April,4,Admin Block,Administrative Block,64,22,1813.1,32.87,10 AM - 5 PM,2061.42,1690.36
+2026,May,5,Admin Block,Administrative Block,75,23,2061.42,33.56,10 AM - 5 PM,1916.87,1571.83
+2026,June,6,Admin Block,Administrative Block,72,22,1916.87,26.55,10 AM - 5 PM,1763.62,1446.17
+2026,July,7,Admin Block,Administrative Block,61,23,1763.62,26.96,10 AM - 5 PM,1712.4,1404.17
+2026,August,8,Admin Block,Administrative Block,60,22,1712.4,27.86,10 AM - 5 PM,1832.92,1502.99
+2026,September,9,Admin Block,Administrative Block,75,21,1832.92,26.61,10 AM - 5 PM,1925.58,1578.98
+2026,October,10,Admin Block,Administrative Block,70,23,1925.58,25.96,10 AM - 5 PM,1805.75,1480.72
+2026,November,11,Admin Block,Administrative Block,74,21,1805.75,25.0,10 AM - 5 PM,1763.74,1446.27
+2026,December,12,Admin Block,Administrative Block,65,20,1763.74,25.41,10 AM - 5 PM,1622.08,1330.11
+2024,January,1,Hostel,Residential Block,394,22,7600.0,25.1,7 PM - 10 PM,10288.19,8436.32
+2024,February,2,Hostel,Residential Block,399,20,10288.19,26.08,7 PM - 10 PM,10932.28,8964.47
+2024,March,3,Hostel,Residential Block,422,23,10932.28,29.35,7 PM - 10 PM,12309.98,10094.18
+2024,April,4,Hostel,Residential Block,355,22,12309.98,31.1,7 PM - 10 PM,10936.6,8968.01
+2024,May,5,Hostel,Residential Block,335,23,10936.6,34.12,7 PM - 10 PM,10822.9,8874.78
+2024,June,6,Hostel,Residential Block,390,22,10822.9,26.87,7 PM - 10 PM,11528.6,9453.45
+2024,July,7,Hostel,Residential Block,338,23,11528.6,25.94,7 PM - 10 PM,10797.14,8853.65
+2024,August,8,Hostel,Residential Block,414,22,10797.14,28.15,7 PM - 10 PM,10402.23,8529.83
+2024,September,9,Hostel,Residential Block,353,21,10402.23,27.66,7 PM - 10 PM,9796.34,8033.0
+2024,October,10,Hostel,Residential Block,309,23,9796.34,28.02,7 PM - 10 PM,9940.63,8151.32
+2024,November,11,Hostel,Residential Block,323,21,9940.63,27.25,7 PM - 10 PM,9798.93,8035.12
+2024,December,12,Hostel,Residential Block,322,20,9798.93,23.85,7 PM - 10 PM,10261.17,8414.16
+2025,January,1,Hostel,Residential Block,308,22,10261.17,23.95,7 PM - 10 PM,10274.71,8425.26
+2025,February,2,Hostel,Residential Block,356,20,10274.71,26.21,7 PM - 10 PM,11035.71,9049.28
+2025,March,3,Hostel,Residential Block,355,23,11035.71,29.87,7 PM - 10 PM,10256.67,8410.47
+2025,April,4,Hostel,Residential Block,365,22,10256.67,32.4,7 PM - 10 PM,11236.83,9214.2
+2025,May,5,Hostel,Residential Block,323,23,11236.83,33.34,7 PM - 10 PM,10840.53,8889.23
+2025,June,6,Hostel,Residential Block,328,22,10840.53,28.07,7 PM - 10 PM,10388.92,8518.91
+2025,July,7,Hostel,Residential Block,368,23,10388.92,28.46,7 PM - 10 PM,9712.45,7964.21
+2025,August,8,Hostel,Residential Block,409,22,9712.45,26.66,7 PM - 10 PM,9962.66,8169.38
+2025,September,9,Hostel,Residential Block,307,21,9962.66,27.53,7 PM - 10 PM,9707.94,7960.51
+2025,October,10,Hostel,Residential Block,318,23,9707.94,27.77,7 PM - 10 PM,10911.68,8947.58
+2025,November,11,Hostel,Residential Block,370,21,10911.68,25.03,7 PM - 10 PM,9258.89,7592.29
+2025,December,12,Hostel,Residential Block,388,20,9258.89,24.93,7 PM - 10 PM,10423.38,8547.17
+2026,January,1,Hostel,Residential Block,418,22,10423.38,24.1,7 PM - 10 PM,10078.78,8264.6
+2026,February,2,Hostel,Residential Block,343,20,10078.78,26.69,7 PM - 10 PM,10354.56,8490.74
+2026,March,3,Hostel,Residential Block,310,23,10354.56,29.36,7 PM - 10 PM,11267.92,9239.69
+2026,April,4,Hostel,Residential Block,345,22,11267.92,31.6,7 PM - 10 PM,11009.29,9027.62
+2026,May,5,Hostel,Residential Block,412,23,11009.29,34.42,7 PM - 10 PM,11518.33,9445.03
+2026,June,6,Hostel,Residential Block,349,22,11518.33,27.3,7 PM - 10 PM,11063.25,9071.86
+2026,July,7,Hostel,Residential Block,315,23,11063.25,27.97,7 PM - 10 PM,10535.41,8639.04
+2026,August,8,Hostel,Residential Block,318,22,10535.41,26.39,7 PM - 10 PM,10379.33,8511.05
+2026,September,9,Hostel,Residential Block,356,21,10379.33,27.55,7 PM - 10 PM,10601.51,8693.24
+2026,October,10,Hostel,Residential Block,414,23,10601.51,26.8,7 PM - 10 PM,10470.5,8585.81
+2026,November,11,Hostel,Residential Block,418,21,10470.5,26.41,7 PM - 10 PM,10811.04,8865.05
+2026,December,12,Hostel,Residential Block,395,20,10811.04,22.59,7 PM - 10 PM,9492.54,7783.88
+2024,January,1,Laboratory Block,Lab Block,228,22,6500.0,24.21,9 AM - 5 PM,8440.7,6921.37
+2024,February,2,Laboratory Block,Lab Block,224,20,8440.7,27.32,9 AM - 5 PM,8394.02,6883.1
+2024,March,3,Laboratory Block,Lab Block,223,23,8394.02,28.73,9 AM - 5 PM,9083.71,7448.64
+2024,April,4,Laboratory Block,Lab Block,225,22,9083.71,31.25,9 AM - 5 PM,8610.14,7060.31
+2024,May,5,Laboratory Block,Lab Block,209,23,8610.14,34.24,9 AM - 5 PM,7961.11,6528.11
+2024,June,6,Laboratory Block,Lab Block,215,22,7961.11,29.49,9 AM - 5 PM,7853.99,6440.27
+2024,July,7,Laboratory Block,Lab Block,271,23,7853.99,25.91,9 AM - 5 PM,8320.34,6822.68
+2024,August,8,Laboratory Block,Lab Block,263,22,8320.34,25.76,9 AM - 5 PM,8150.46,6683.38
+2024,September,9,Laboratory Block,Lab Block,270,21,8150.46,28.63,9 AM - 5 PM,9213.95,7555.44
+2024,October,10,Laboratory Block,Lab Block,263,23,9213.95,27.64,9 AM - 5 PM,8644.13,7088.19
+2024,November,11,Laboratory Block,Lab Block,255,21,8644.13,24.86,9 AM - 5 PM,8413.06,6898.71
+2024,December,12,Laboratory Block,Lab Block,213,20,8413.06,23.58,9 AM - 5 PM,7893.38,6472.57
+2025,January,1,Laboratory Block,Lab Block,256,22,7893.38,25.34,9 AM - 5 PM,8311.24,6815.22
+2025,February,2,Laboratory Block,Lab Block,225,20,8311.24,26.94,9 AM - 5 PM,7548.65,6189.89
+2025,March,3,Laboratory Block,Lab Block,257,23,7548.65,31.42,9 AM - 5 PM,9051.03,7421.84
+2025,April,4,Laboratory Block,Lab Block,230,22,9051.03,30.89,9 AM - 5 PM,8665.44,7105.66
+2025,May,5,Laboratory Block,Lab Block,209,23,8665.44,32.8,9 AM - 5 PM,9298.78,7625.0
+2025,June,6,Laboratory Block,Lab Block,234,22,9298.78,26.99,9 AM - 5 PM,8451.12,6929.92
+2025,July,7,Laboratory Block,Lab Block,267,23,8451.12,26.35,9 AM - 5 PM,8537.68,7000.9
+2025,August,8,Laboratory Block,Lab Block,243,22,8537.68,25.88,9 AM - 5 PM,7936.2,6507.68
+2025,September,9,Laboratory Block,Lab Block,202,21,7936.2,28.28,9 AM - 5 PM,8044.32,6596.34
+2025,October,10,Laboratory Block,Lab Block,245,23,8044.32,27.32,9 AM - 5 PM,8116.39,6655.44
+2025,November,11,Laboratory Block,Lab Block,261,21,8116.39,27.35,9 AM - 5 PM,7465.09,6121.37
+2025,December,12,Laboratory Block,Lab Block,211,20,7465.09,24.35,9 AM - 5 PM,7802.29,6397.88
+2026,January,1,Laboratory Block,Lab Block,243,22,7802.29,26.37,9 AM - 5 PM,7877.17,6459.28
+2026,February,2,Laboratory Block,Lab Block,256,20,7877.17,26.86,9 AM - 5 PM,7969.87,6535.29
+2026,March,3,Laboratory Block,Lab Block,228,23,7969.87,29.11,9 AM - 5 PM,8631.91,7078.17
+2026,April,4,Laboratory Block,Lab Block,260,22,8631.91,33.46,9 AM - 5 PM,8575.32,7031.76
+2026,May,5,Laboratory Block,Lab Block,205,23,8575.32,33.18,9 AM - 5 PM,8977.81,7361.8
+2026,June,6,Laboratory Block,Lab Block,204,22,8977.81,26.92,9 AM - 5 PM,7812.42,6406.18
+2026,July,7,Laboratory Block,Lab Block,224,23,7812.42,26.24,9 AM - 5 PM,7962.47,6529.23
+2026,August,8,Laboratory Block,Lab Block,266,22,7962.47,26.07,9 AM - 5 PM,8663.26,7103.87
+2026,September,9,Laboratory Block,Lab Block,234,21,8663.26,27.43,9 AM - 5 PM,7940.72,6511.39
+2026,October,10,Laboratory Block,Lab Block,225,23,7940.72,26.22,9 AM - 5 PM,7480.59,6134.08
+2026,November,11,Laboratory Block,Lab Block,199,21,7480.59,27.15,9 AM - 5 PM,7846.28,6433.95
+2026,December,12,Laboratory Block,Lab Block,217,20,7846.28,22.82,9 AM - 5 PM,8200.51,6724.42
+2024,January,1,Auditorium,Event Space,152,22,3400.0,24.6,Event Based,3592.01,2945.45
+2024,February,2,Auditorium,Event Space,144,20,3592.01,26.37,Event Based,3238.75,2655.77
+2024,March,3,Auditorium,Event Space,154,23,3238.75,31.47,Event Based,3692.76,3028.06
+2024,April,4,Auditorium,Event Space,124,22,3692.76,31.62,Event Based,3792.65,3109.97
+2024,May,5,Auditorium,Event Space,135,23,3792.65,33.31,Event Based,3524.72,2890.27
+2024,June,6,Auditorium,Event Space,121,22,3524.72,27.5,Event Based,3449.64,2828.7
+2024,July,7,Auditorium,Event Space,125,23,3449.64,25.92,Event Based,3615.37,2964.6
+2024,August,8,Auditorium,Event Space,137,22,3615.37,28.03,Event Based,3555.57,2915.57
+2024,September,9,Auditorium,Event Space,157,21,3555.57,28.63,Event Based,3491.42,2862.96
+2024,October,10,Auditorium,Event Space,119,23,3491.42,25.83,Event Based,3255.11,2669.19
+2024,November,11,Auditorium,Event Space,155,21,3255.11,26.56,Event Based,3456.79,2834.57
+2024,December,12,Auditorium,Event Space,131,20,3456.79,25.42,Event Based,3272.07,2683.1
+2025,January,1,Auditorium,Event Space,152,22,3272.07,24.01,Event Based,3603.17,2954.6
+2025,February,2,Auditorium,Event Space,154,20,3603.17,27.96,Event Based,3685.61,3022.2
+2025,March,3,Auditorium,Event Space,162,23,3685.61,28.56,Event Based,3310.96,2714.99
+2025,April,4,Auditorium,Event Space,138,22,3310.96,32.01,Event Based,3477.84,2851.83
+2025,May,5,Auditorium,Event Space,159,23,3477.84,31.69,Event Based,4087.32,3351.6
+2025,June,6,Auditorium,Event Space,144,22,4087.32,27.94,Event Based,3562.81,2921.5
+2025,July,7,Auditorium,Event Space,127,23,3562.81,26.53,Event Based,3530.15,2894.72
+2025,August,8,Auditorium,Event Space,159,22,3530.15,27.91,Event Based,3593.38,2946.57
+2025,September,9,Auditorium,Event Space,127,21,3593.38,28.17,Event Based,3309.65,2713.91
+2025,October,10,Auditorium,Event Space,164,23,3309.65,27.61,Event Based,3648.29,2991.6
+2025,November,11,Auditorium,Event Space,133,21,3648.29,27.3,Event Based,3497.48,2867.93
+2025,December,12,Auditorium,Event Space,124,20,3497.48,23.64,Event Based,3355.03,2751.12
+2026,January,1,Auditorium,Event Space,163,22,3355.03,24.37,Event Based,3729.69,3058.35
+2026,February,2,Auditorium,Event Space,122,20,3729.69,27.47,Event Based,3581.82,2937.09
+2026,March,3,Auditorium,Event Space,128,23,3581.82,31.3,Event Based,3822.63,3134.56
+2026,April,4,Auditorium,Event Space,124,22,3822.63,31.22,Event Based,3750.86,3075.71
+2026,May,5,Auditorium,Event Space,143,23,3750.86,31.66,Event Based,3700.94,3034.77
+2026,June,6,Auditorium,Event Space,140,22,3700.94,26.91,Event Based,3520.58,2886.88
+2026,July,7,Auditorium,Event Space,126,23,3520.58,28.14,Event Based,3847.26,3154.75
+2026,August,8,Auditorium,Event Space,128,22,3847.26,26.46,Event Based,3618.53,2967.19
+2026,September,9,Auditorium,Event Space,154,21,3618.53,27.2,Event Based,3446.36,2826.02
+2026,October,10,Auditorium,Event Space,162,23,3446.36,26.03,Event Based,3839.14,3148.09
+2026,November,11,Auditorium,Event Space,120,21,3839.14,26.86,Event Based,3420.61,2804.9
+2026,December,12,Auditorium,Event Space,163,20,3420.61,25.13,Event Based,3554.27,2914.5

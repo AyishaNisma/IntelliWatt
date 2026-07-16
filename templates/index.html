@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Smart Campus Energy</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">
+            <div class="logo-icon">⚡</div>
+            <span>IntelliWatt</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="#features">Features</a>
+            <a href="/login">Dashboard</a>
+            <a href="/login">ESG</a>
+            <a href="/login" class="login-btn">Login</a>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i data-lucide="leaf"></i>
+                AI-Powered Smart Campus Sustainability Platform
+            </div>
+
+            <h1>
+                Powering Smarter Campuses with Artificial Intelligence
+            </h1>
+
+            <p>
+                IntelliWatt helps campuses monitor energy consumption, predict future usage,
+                reduce carbon emissions, and make sustainable decisions using AI-driven insights.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/register" class="primary-btn">Explore Platform</a>
+                <a href="#features" class="secondary-btn">View Demo</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="hero-card-header">
+                <h3>Smart Campus Overview</h3>
+                <span class="live-dot"></span>
+            </div>
+
+            <div class="overview-grid">
+                <div class="overview-box">
+                    <i data-lucide="zap"></i>
+                    <h2>{{ home_data.total_energy }}</h2>
+                    <p>kWh Used</p>
+                </div>
+
+                <div class="overview-box">
+                    <i data-lucide="leaf"></i>
+                    <h2>{{ home_data.green_score }}/100</h2>
+                    <p>Green Score</p>
+                </div>
+
+                <div class="overview-box">
+                    <i data-lucide="cloud"></i>
+                    <h2>{{ home_data.carbon_reduced }}T</h2>
+                    <p>CO₂ Reduction Potential</p>
+                </div>
+
+                <div class="overview-box">
+                    <i data-lucide="trending-down"></i>
+
+                    {% if home_data.energy_saved_direction == "saved" %}
+                        <h2>{{ home_data.energy_saved_percent }}%</h2>
+                        <p>Energy Saved</p>
+                    {% else %}
+                        <h2>{{ home_data.energy_saved_percent }}%</h2>
+                        <p>Energy Increase</p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="wattson-mini-card">
+                <div class="mini-avatar">🤖</div>
+                <div>
+                    <h4>Wattson Insight</h4>
+                    <p>{{ home_data.wattson_insight }}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section" id="features">
+        <div class="section-heading">
+            <p class="eyebrow">Platform Features</p>
+            <h2>Everything needed for smart campus energy management</h2>
+            <span>
+                IntelliWatt combines machine learning, analytics, ESG reporting, and AI assistance
+                into one sustainable campus platform.
+            </span>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="brain"></i>
+                </div>
+                <h3>ML Energy Prediction</h3>
+                <p>
+                    Predict future department-wise energy consumption using a trained Random Forest model.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="bar-chart-3"></i>
+                </div>
+                <h3>Dynamic Analytics</h3>
+                <p>
+                    Visualize energy usage, carbon emissions, occupancy impact, and sustainability trends.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="map"></i>
+                </div>
+                <h3>Campus Digital Twin</h3>
+                <p>
+                    View department-wise energy status through an interactive smart campus map.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="file-text"></i>
+                </div>
+                <h3>ESG Report</h3>
+                <p>
+                    Generate dataset-driven ESG reports with carbon impact and AI-based recommendations.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="bot"></i>
+                </div>
+                <h3>Wattson AI Assistant</h3>
+                <p>
+                    Ask a dataset-grounded AI assistant for sustainability insights and action plans.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <h3>Green Campus Insights</h3>
+                <p>
+                    Identify high-energy departments and improve energy efficiency across the campus.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div>
+            <p class="eyebrow">Built for Sustainable Campus Operations</p>
+            <h2>Turn campus energy data into intelligent decisions.</h2>
+            <span>
+                From prediction to ESG reporting, IntelliWatt helps institutions reduce energy wastage
+                and promote sustainability.
+            </span>
+        </div>
+
+        <a href="/login" class="primary-btn">Open Dashboard</a>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 IntelliWatt | AI-Powered Smart Energy Management System</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

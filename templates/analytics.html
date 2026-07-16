@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Energy Analytics</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+
+   <aside class="sidebar">
+    <div class="sidebar-logo">
+        <div class="logo-icon">⚡</div>
+        <span>IntelliWatt</span>
+    </div>
+
+    <div class="user-role-box">
+        <p>{{ current_user_name }}</p>
+        <span>{{ current_user_role }}</span>
+    </div>
+
+    <div class="sidebar-menu">
+
+        {% if current_user_role in ["Admin", "Faculty"] %}
+        <a class="{% if request.endpoint == 'dashboard' %}active{% endif %}" href="/dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Overview
+        </a>
+
+        <a class="{% if request.endpoint == 'prediction' %}active{% endif %}" href="/prediction">
+            <i data-lucide="brain"></i>
+            Prediction
+        </a>
+
+        <a class="{% if request.endpoint == 'analytics' %}active{% endif %}" href="/analytics">
+            <i data-lucide="bar-chart-3"></i>
+            Analytics
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'campus' %}active{% endif %}" href="/campus">
+            <i data-lucide="map"></i>
+            Campus Map
+        </a>
+
+        {% if current_user_role == "Admin" %}
+        <a class="{% if request.endpoint == 'report' %}active{% endif %}" href="/report">
+            <i data-lucide="file-text"></i>
+            ESG Report
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'wattson' %}active{% endif %}" href="/wattson">
+            <i data-lucide="bot"></i>
+            Wattson AI
+        </a>
+
+        <a href="/logout" class="logout-link">
+            <i data-lucide="log-out"></i>
+            Back to Home
+        </a>
+
+    </div>
+</aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-header">
+    <div>
+        <p class="eyebrow">{{ current_user_role }} Access</p>
+        <h1>Energy Analytics</h1>
+        <span>
+            Department-wise usage, carbon footprint, occupancy patterns, and sustainability trends.
+        </span>
+    </div>
+</header>
+        <section class="analytics-summary">
+            <div class="summary-card">
+                <div class="kpi-icon green">
+                    <i data-lucide="building-2"></i>
+                </div>
+                <p>Highest Usage</p>
+                <h2>{{ analytics_data.highest_department }}</h2>
+                <span class="danger">{{ analytics_data.highest_usage }} kWh</span>
+            </div>
+
+            <div class="summary-card">
+                <div class="kpi-icon amber">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <p>Best Performing</p>
+                <h2>{{ analytics_data.best_department }}</h2>
+                <span class="positive">{{ analytics_data.best_usage }} kWh</span>
+            </div>
+
+            <div class="summary-card">
+                <div class="kpi-icon blue">
+                    <i data-lucide="users"></i>
+                </div>
+                <p>Peak Occupancy</p>
+                <h2>{{ analytics_data.peak_occupancy_department }}</h2>
+                <span class="warning">Highest Occupancy Load</span>
+            </div>
+
+            <div class="summary-card">
+                <div class="kpi-icon green">
+                    <i data-lucide="cloud"></i>
+                </div>
+                <p>Carbon Reduction Potential</p>
+                <h2>{{ analytics_data.carbon_reduced }} tons</h2>
+                <span class="positive">Estimated 8% Reduction</span>
+            </div>
+        </section>
+
+        <section class="analytics-grid">
+            <div class="chart-card">
+                <div class="card-title">
+                    <h3>Department-wise Energy Usage</h3>
+                    <p>Energy consumption across campus departments.</p>
+                </div>
+                <canvas id="analyticsDepartmentChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <div class="card-title">
+                    <h3>Carbon Emission Comparison</h3>
+                    <p>CO₂ emission contribution by department.</p>
+                </div>
+                <canvas id="carbonChart"></canvas>
+            </div>
+        </section>
+
+        <section class="analytics-grid">
+            <div class="chart-card">
+                <div class="card-title">
+                    <h3>Occupancy vs Energy Usage</h3>
+                    <p>Relationship between occupancy and electricity consumption.</p>
+                </div>
+                <canvas id="occupancyChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <div class="card-title">
+                    <h3>Monthly Sustainability Trend</h3>
+                    <p>Sustainability score trend across months.</p>
+                </div>
+                <canvas id="sustainabilityChart"></canvas>
+            </div>
+        </section>
+
+        <section class="insight-wide-card">
+            <div class="card-title">
+                <h3>Analytics Summary</h3>
+                <p>Key findings generated from campus energy data.</p>
+            </div>
+
+            <div class="analytics-insights">
+                {% for insight in analytics_data.insights %}
+                <div class="analytics-insight-item">
+                    <i data-lucide="zap"></i>
+                    <div>
+                        <h4>{{ insight.title }}</h4>
+                        <p>{{ insight.description }}</p>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+
+    <script>
+        window.analyticsData = {{ analytics_data | tojson }};
+    </script>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

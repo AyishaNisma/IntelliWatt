@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Energy Prediction</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+    <div class="sidebar-logo">
+        <div class="logo-icon">⚡</div>
+        <span>IntelliWatt</span>
+    </div>
+
+    <div class="user-role-box">
+        <p>{{ current_user_name }}</p>
+        <span>{{ current_user_role }}</span>
+    </div>
+
+    <div class="sidebar-menu">
+
+        {% if current_user_role in ["Admin", "Faculty"] %}
+        <a class="{% if request.endpoint == 'dashboard' %}active{% endif %}" href="/dashboard">
+            <i data-lucide="layout-dashboard"></i>
+            Overview
+        </a>
+
+        <a class="{% if request.endpoint == 'prediction' %}active{% endif %}" href="/prediction">
+            <i data-lucide="brain"></i>
+            Prediction
+        </a>
+
+        <a class="{% if request.endpoint == 'analytics' %}active{% endif %}" href="/analytics">
+            <i data-lucide="bar-chart-3"></i>
+            Analytics
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'campus' %}active{% endif %}" href="/campus">
+            <i data-lucide="map"></i>
+            Campus Map
+        </a>
+
+        {% if current_user_role == "Admin" %}
+        <a class="{% if request.endpoint == 'report' %}active{% endif %}" href="/report">
+            <i data-lucide="file-text"></i>
+            ESG Report
+        </a>
+        {% endif %}
+
+        <a class="{% if request.endpoint == 'wattson' %}active{% endif %}" href="/wattson">
+            <i data-lucide="bot"></i>
+            Wattson AI
+        </a>
+
+        <a href="/logout" class="logout-link">
+            <i data-lucide="log-out"></i>
+            Back to Home
+        </a>
+
+    </div>
+</aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-header">
+    <div>
+        <p class="eyebrow">{{ current_user_role }} Access</p>
+        <h1>Energy Consumption Prediction ⚡</h1>
+        <span>
+            Predict future campus energy usage using the trained ML model.
+        </span>
+    </div>
+</header>
+
+        <section class="prediction-layout">
+            <div class="prediction-form-card">
+                <div class="card-title">
+                    <h3>Prediction Input</h3>
+                    <p>Enter department details to forecast next month’s energy usage.</p>
+                </div>
+
+                <form id="predictionForm">
+                    <div class="form-group">
+                        <label>Month</label>
+                        <select id="month" required>
+                            <option value="">Select Month</option>
+                            <option>January</option>
+                            <option>February</option>
+                            <option>March</option>
+                            <option>April</option>
+                            <option>May</option>
+                            <option>June</option>
+                            <option>July</option>
+                            <option>August</option>
+                            <option>September</option>
+                            <option>October</option>
+                            <option>November</option>
+                            <option>December</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Department</label>
+                        <select id="department" required>
+                            <option value="">Select Department</option>
+                            <option>AI &amp; ML Block</option>
+                            <option>Computer Science Block</option>
+                            <option>ECE Block</option>
+                            <option>EEE Block</option>
+                            <option>Mechanical Block</option>
+                            <option>Civil Block</option>
+                            <option>Library</option>
+                            <option>Admin Block</option>
+                            <option>Hostel</option>
+                            <option>Laboratory Block</option>
+                            <option>Auditorium</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Occupancy</label>
+                        <input type="number" id="occupancy" placeholder="Example: 320" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Working Days</label>
+                        <input type="number" id="workingDays" placeholder="Example: 24" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Previous Month Consumption (kWh)</label>
+                        <input type="number" id="previousUsage" placeholder="Example: 5800" required />
+                    </div>
+
+                    <button type="submit" class="predict-btn">
+                        <i data-lucide="sparkles"></i>
+                        Predict Energy Usage
+                    </button>
+                </form>
+            </div>
+
+            <div class="prediction-result-card">
+                <div class="result-empty" id="emptyState">
+                    <div class="result-icon">⚡</div>
+                    <h3>Prediction result will appear here</h3>
+                    <p>
+                        Fill the form and click predict to view estimated energy usage,
+                        carbon emission, usage status, and Wattson recommendation.
+                    </p>
+                </div>
+
+                <div class="result-content hidden" id="resultContent">
+                    <p class="eyebrow">Prediction Result</p>
+
+                    <h2 id="predictedEnergy">0 kWh</h2>
+                    <span class="result-label">Predicted Energy Consumption</span>
+
+                    <div class="result-metrics">
+                        <div>
+                            <p>Carbon Emission</p>
+                            <h3 id="carbonEmission">0 kg CO₂</h3>
+                        </div>
+
+                        <div>
+                            <p>Status</p>
+                            <h3 id="usageStatus">Moderate Usage</h3>
+                        </div>
+                    </div>
+
+                    <div class="ai-recommendation">
+                        <h4>Wattson Recommendation</h4>
+                        <p id="recommendationText">
+                            Smart recommendation will appear here.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

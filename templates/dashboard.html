@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IntelliWatt | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon">⚡</div>
+            <span>IntelliWatt</span>
+        </div>
+
+        <div class="user-role-box">
+    <p>{{ current_user_name }}</p>
+    <span>{{ current_user_role }}</span>
+</div>
+
+        <div class="sidebar-menu">
+
+    {% if current_user_role in ["Admin", "Faculty"] %}
+    <a class="active" href="/dashboard">
+        <i data-lucide="layout-dashboard"></i>
+        Overview
+    </a>
+
+    <a href="/prediction">
+        <i data-lucide="brain"></i>
+        Prediction
+    </a>
+
+    <a href="/analytics">
+        <i data-lucide="bar-chart-3"></i>
+        Analytics
+    </a>
+    {% endif %}
+
+    <a href="/campus">
+        <i data-lucide="map"></i>
+        Campus Map
+    </a>
+
+    {% if current_user_role == "Admin" %}
+    <a href="/report">
+        <i data-lucide="file-text"></i>
+        ESG Report
+    </a>
+    {% endif %}
+
+    <a href="/wattson">
+        <i data-lucide="bot"></i>
+        Wattson AI
+    </a>
+
+    <a href="/logout" class="logout-link">
+        <i data-lucide="log-out"></i>
+        Back to Home
+    </a>
+
+</div>
+    </aside>
+
+    <main class="dashboard-main">
+        <header class="dashboard-header">
+            <div>
+                <p class="eyebrow">{{ current_user_role }} Dashboard</p>
+                <h1>Welcome back, {{ current_user_name }} 👋</h1>
+                <span>
+                    Dynamic insights from {{ dashboard_data.latest_month }} {{ dashboard_data.latest_year }} campus energy data.
+                </span>
+            </div>
+
+            <a href="/download-report" class="report-btn">
+                <i data-lucide="download"></i>
+                Generate ESG Report
+            </a>
+        </header>
+
+        <section class="dashboard-kpis">
+            <div class="kpi-card">
+                <div class="kpi-icon green">
+                    <i data-lucide="zap"></i>
+                </div>
+                <p>Total Energy</p>
+                <h2>{{ dashboard_data.total_energy }} kWh</h2>
+
+                {% if dashboard_data.energy_saved_direction == "saved" %}
+                    <span class="positive">↓ {{ dashboard_data.energy_saved_percent }}% saved</span>
+                {% else %}
+                    <span class="danger">↑ {{ dashboard_data.energy_saved_percent }}% increase</span>
+                {% endif %}
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon blue">
+                    <i data-lucide="cloud"></i>
+                </div>
+                <p>Carbon Emission</p>
+                <h2>{{ dashboard_data.total_carbon_tons }} tons</h2>
+                <span class="warning">CO₂ Equivalent</span>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon amber">
+                    <i data-lucide="leaf"></i>
+                </div>
+                <p>Sustainability Score</p>
+                <h2>{{ dashboard_data.sustainability_score }}/100</h2>
+                <span class="positive">Dataset Based</span>
+            </div>
+
+            <div class="kpi-card">
+                <div class="kpi-icon green">
+                    <i data-lucide="trending-up"></i>
+                </div>
+                <p>Next Month Estimate</p>
+                <h2>{{ dashboard_data.predicted_next_month }} kWh</h2>
+                <span class="warning">Forecast Estimate</span>
+            </div>
+        </section>
+
+        <section class="dashboard-grid">
+            <div class="chart-card large">
+                <div class="card-title">
+                    <h3>Monthly Energy Trend</h3>
+                    <p>Energy consumption trend for {{ dashboard_data.latest_year }}</p>
+                </div>
+                <canvas id="energyChart"></canvas>
+            </div>
+
+            <div class="insight-panel">
+                <div class="card-title">
+                    <h3>Wattson Insights</h3>
+                    <p>AI-style observations from campus energy data</p>
+                </div>
+
+                {% for insight in dashboard_data.insights %}
+                <div class="insight-item">
+                    <div class="dot green"></div>
+                    <p>{{ insight }}</p>
+                </div>
+                {% endfor %}
+
+                <div class="ai-recommendation">
+                    <h4>Smart Recommendation</h4>
+                    <p>
+                        {{ dashboard_data.highest_department }} consumed the highest energy.
+                        Prioritize monitoring, equipment shutdown reminders, and peak-hour optimization.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard-grid bottom">
+            <div class="chart-card">
+                <div class="card-title">
+                    <h3>Department Usage</h3>
+                    <p>Department-wise energy usage for {{ dashboard_data.latest_month }}</p>
+                </div>
+                <canvas id="departmentChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <div class="card-title">
+                    <h3>High Consumption Alerts</h3>
+                    <p>Top departments requiring energy monitoring</p>
+                </div>
+
+                <div class="building-list">
+                    {% for alert in dashboard_data.alerts %}
+                    <div class="building-row">
+                        <span>{{ alert.department }}</span>
+
+                        {% if alert.status == "High consumption" %}
+                            <strong class="high">{{ alert.usage }} kWh</strong>
+                        {% elif alert.status == "Moderate consumption" %}
+                            <strong class="moderate">{{ alert.usage }} kWh</strong>
+                        {% else %}
+                            <strong class="efficient">{{ alert.usage }} kWh</strong>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        window.dashboardData = {{ dashboard_data | tojson }};
+    </script>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
